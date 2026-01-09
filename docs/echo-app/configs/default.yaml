@@ -1,0 +1,28 @@
+memory: 
+  enabled: true
+  storage_path: "data/notes.db"
+
+commands:
+  time:
+    enabled: true
+  sysinfo:
+    enabled: true
+  notes:
+    enabled: true
+
+tts:
+  offline:
+    enabled: true
+    voices:
+      - name: "default"
+        language: "en-US"
+      - name: "female"
+        language: "en-US"
+
+autostart:
+  linux:
+    enabled: true
+  macos:
+    enabled: true
+  windows:
+    enabled: true

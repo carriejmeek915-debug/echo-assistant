@@ -1,0 +1,12 @@
+[Unit]
+Description=Echo Assistant (user)
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/env python3 /home/carriejmeek915/echo/echo-assistant/echo.py
+Restart=on-failure
+WorkingDirectory=/home/carriejmeek915/echo/echo-assistant
+
+[Install]
+WantedBy=default.target

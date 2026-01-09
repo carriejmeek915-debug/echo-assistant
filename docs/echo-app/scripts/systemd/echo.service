@@ -1,0 +1,13 @@
+[Unit]
+Description=Echo Application Service
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /path/to/your/echo-app/src/main.py
+WorkingDirectory=/path/to/your/echo-app
+StandardOutput=journal
+StandardError=journal
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

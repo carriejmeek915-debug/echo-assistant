@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Echo Assistant
+Exec=/usr/bin/env python3 /home/carriejmeek915/echo/echo-assistant/echo.py --gui
+Type=Application
+Terminal=false
+Icon=/home/carriejmeek915/.local/share/icons/echo.png
+Categories=Utility;

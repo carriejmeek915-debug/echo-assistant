@@ -1,0 +1,8 @@
+Flask==2.0.3
+requests==2.26.0
+pyttsx3==2.7
+pyaudio==0.2.11
+speechrecognition==3.8.1
+python-dateutil==2.8.2
+pyyaml==5.4.1
+sqlite3==2.6.0

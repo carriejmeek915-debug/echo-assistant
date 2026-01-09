@@ -1,0 +1,13 @@
+[Unit]
+Description=Echo Assistant Service
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /home/carriejmeek915/echo-assistant/src/echo.py
+WorkingDirectory=/home/carriejmeek915/echo-assistant/src
+StandardOutput=journal
+StandardError=journal
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
